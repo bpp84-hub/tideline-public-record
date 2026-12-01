@@ -17,11 +17,38 @@
   ],
   "publisher": "JBPS Capital LLC",
   "delay_days": 90,
-  "shown_through": "2026-09-01",
+  "shown_through": "2026-09-02",
   "first_session": "2026-07-27",
-  "sessions": 27,
+  "sessions": 28,
   "allocation_changes": [],
   "entries": [
+    {
+      "as_of": "2026-09-02",
+      "signal_lines": [
+        {
+          "name": "Flagship · US Equity Indices",
+          "market_regime": "Risk-on"
+        }
+      ],
+      "allocation": {
+        "state": "Fully invested",
+        "weights": [
+          {
+            "ticker": "SPY",
+            "weight": "50%"
+          },
+          {
+            "ticker": "QQQ",
+            "weight": "50%"
+          }
+        ]
+      },
+      "no_margin_line": {
+        "name": "No-margin line",
+        "state": "Fully invested"
+      },
+      "published_at": "2026-09-29T17:30:20-04:00"
+    },
     {
       "as_of": "2026-09-01",
       "signal_lines": [
