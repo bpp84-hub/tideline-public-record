@@ -17,11 +17,119 @@
   ],
   "publisher": "JBPS Capital LLC",
   "delay_days": 90,
-  "shown_through": "2026-09-04",
+  "shown_through": "2026-09-11",
   "first_session": "2026-07-27",
-  "sessions": 30,
+  "sessions": 34,
   "allocation_changes": [],
   "entries": [
+    {
+      "as_of": "2026-09-11",
+      "signal_lines": [
+        {
+          "name": "Flagship · US Equity Indices",
+          "market_regime": "Risk-on"
+        }
+      ],
+      "allocation": {
+        "state": "Fully invested",
+        "weights": [
+          {
+            "ticker": "SPY",
+            "weight": "50%"
+          },
+          {
+            "ticker": "QQQ",
+            "weight": "50%"
+          }
+        ]
+      },
+      "no_margin_line": {
+        "name": "No-margin line",
+        "state": "Fully invested"
+      },
+      "published_at": "2026-09-29T17:30:20-04:00"
+    },
+    {
+      "as_of": "2026-09-10",
+      "signal_lines": [
+        {
+          "name": "Flagship · US Equity Indices",
+          "market_regime": "Risk-on"
+        }
+      ],
+      "allocation": {
+        "state": "Fully invested",
+        "weights": [
+          {
+            "ticker": "SPY",
+            "weight": "50%"
+          },
+          {
+            "ticker": "QQQ",
+            "weight": "50%"
+          }
+        ]
+      },
+      "no_margin_line": {
+        "name": "No-margin line",
+        "state": "Fully invested"
+      },
+      "published_at": "2026-09-29T17:30:20-04:00"
+    },
+    {
+      "as_of": "2026-09-09",
+      "signal_lines": [
+        {
+          "name": "Flagship · US Equity Indices",
+          "market_regime": "Risk-on"
+        }
+      ],
+      "allocation": {
+        "state": "Fully invested",
+        "weights": [
+          {
+            "ticker": "SPY",
+            "weight": "50%"
+          },
+          {
+            "ticker": "QQQ",
+            "weight": "50%"
+          }
+        ]
+      },
+      "no_margin_line": {
+        "name": "No-margin line",
+        "state": "Fully invested"
+      },
+      "published_at": "2026-09-29T17:30:20-04:00"
+    },
+    {
+      "as_of": "2026-09-08",
+      "signal_lines": [
+        {
+          "name": "Flagship · US Equity Indices",
+          "market_regime": "Risk-on"
+        }
+      ],
+      "allocation": {
+        "state": "Fully invested",
+        "weights": [
+          {
+            "ticker": "SPY",
+            "weight": "50%"
+          },
+          {
+            "ticker": "QQQ",
+            "weight": "50%"
+          }
+        ]
+      },
+      "no_margin_line": {
+        "name": "No-margin line",
+        "state": "Fully invested"
+      },
+      "published_at": "2026-09-29T17:30:20-04:00"
+    },
     {
       "as_of": "2026-09-04",
       "signal_lines": [
